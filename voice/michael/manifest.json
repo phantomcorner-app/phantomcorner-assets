@@ -684,7 +684,8 @@
   "I'm {coach}. I call a combination. Wait. When you hear the clap, throw it. Not fast: every strike full, then back to your guard. All in: every strike came. Missed: one was missing, or you went before the clap. Late: you started late. Keep your feet moving between combinations. Last time your rear low kick went missing most. Today we fix it.": "i-m-coach-i-call-a-combination-wait-when-you-hea-16.mp3",
   "I'm {coach}. I call a combination. Wait. When you hear the clap, throw it. Not fast: every strike full, then back to your guard. All in: every strike came. Missed: one was missing, or you went before the clap. Late: you started late. Keep your feet moving between combinations. Last time your elbow went missing most. Today we fix it.": "i-m-coach-i-call-a-combination-wait-when-you-hea-17.mp3",
   "I'm {coach}. I call a combination. Wait. When you hear the clap, throw it. Not fast: every strike full, then back to your guard. All in: every strike came. Missed: one was missing, or you went before the clap. Late: you started late. Keep your feet moving between combinations. Last time your rear roundhouse went missing most. Today we fix it.": "i-m-coach-i-call-a-combination-wait-when-you-hea-18.mp3",
-  "I'm {coach}. I call a combination. Wait. When you hear the clap, throw it. Not fast: every strike full, then back to your guard. All in: every strike came. Missed: one was missing, or you went before the clap. Late: you started late. Keep your feet moving between combinations. Last time your uppercut went missing most. Today we fix it.": "i-m-coach-i-call-a-combination-wait-when-you-hea-19.mp3"
+  "I'm {coach}. I call a combination. Wait. When you hear the clap, throw it. Not fast: every strike full, then back to your guard. All in: every strike came. Missed: one was missing, or you went before the clap. Late: you started late. Keep your feet moving between combinations. Last time your uppercut went missing most. Today we fix it.": "i-m-coach-i-call-a-combination-wait-when-you-hea-19.mp3",
+  "Move toward the middle.": "move-toward-the-middle.mp3"
  },
  "durMs": {
   "Round one. Listen, wait for the clap, then punch. Go.": 3465,
@@ -1371,10 +1372,11 @@
   "I'm {coach}. I call a combination. Wait. When you hear the clap, throw it. Not fast: every strike full, then back to your guard. All in: every strike came. Missed: one was missing, or you went before the clap. Late: you started late. Keep your feet moving between combinations. Last time your rear low kick went missing most. Today we fix it.": 21757,
   "I'm {coach}. I call a combination. Wait. When you hear the clap, throw it. Not fast: every strike full, then back to your guard. All in: every strike came. Missed: one was missing, or you went before the clap. Late: you started late. Keep your feet moving between combinations. Last time your elbow went missing most. Today we fix it.": 21286,
   "I'm {coach}. I call a combination. Wait. When you hear the clap, throw it. Not fast: every strike full, then back to your guard. All in: every strike came. Missed: one was missing, or you went before the clap. Late: you started late. Keep your feet moving between combinations. Last time your rear roundhouse went missing most. Today we fix it.": 21782,
-  "I'm {coach}. I call a combination. Wait. When you hear the clap, throw it. Not fast: every strike full, then back to your guard. All in: every strike came. Missed: one was missing, or you went before the clap. Late: you started late. Keep your feet moving between combinations. Last time your uppercut went missing most. Today we fix it.": 21457
+  "I'm {coach}. I call a combination. Wait. When you hear the clap, throw it. Not fast: every strike full, then back to your guard. All in: every strike came. Missed: one was missing, or you went before the clap. Late: you started late. Keep your feet moving between combinations. Last time your uppercut went missing most. Today we fix it.": 21457,
+  "Move toward the middle.": 1269
  },
  "voice": "kokoro am_michael",
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "rmsTarget": 0.21412061997490814,
  "words": {
   "Jab, cross!": [
